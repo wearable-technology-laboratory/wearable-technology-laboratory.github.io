@@ -15,7 +15,7 @@ An overview of our work:
    :align: center
    :alt: Diagram showing a cross section of a wearable device with various components labelled
 
-   
+
 .. toctree::
    :maxdepth: 1
    :numbered:
@@ -25,7 +25,9 @@ An overview of our work:
    chapters/people
    chapters/publications
    chapters/outputs_and_resources
+   chapters/leadership
    chapters/facilities
+   chapters/recognition
    chapters/collaborate
    chapters/join_us
    chapters/contact
