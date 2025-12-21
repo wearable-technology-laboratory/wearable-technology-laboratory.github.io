@@ -18,10 +18,10 @@ An overview of our work:
 
 .. toctree::
    :maxdepth: 1
-   :numbered:
    :includehidden:
 
    chapters/research
+   chapters/projects
    chapters/people
    chapters/publications
    chapters/outputs_and_resources

@@ -1,6 +1,8 @@
 Recognition and awards
 ======================
 
+Awards and prizes
+-----------------
 Awards for members of the team:
 
 #. 2025: Best paper, IEEE World Forum on Internet of Things.
