@@ -1,2 +1,2 @@
-Service and research leadership
-===============================
+Service and leadership
+======================

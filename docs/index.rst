@@ -26,9 +26,9 @@ An overview of our work:
    chapters/people
    chapters/publications
    chapters/resources
-   chapters/leadership
    chapters/facilities
+   chapters/leadership
    chapters/recognition
    chapters/collaborate
-   chapters/join_us
+   chapters/join
    chapters/contact
