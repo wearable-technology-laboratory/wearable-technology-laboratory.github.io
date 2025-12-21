@@ -20,11 +20,12 @@ An overview of our work:
    :maxdepth: 2
    :includehidden:
 
+   Home <self>
    chapters/research
    chapters/projects
    chapters/people
    chapters/publications
-   chapters/outputs_and_resources
+   chapters/resources
    chapters/leadership
    chapters/facilities
    chapters/recognition
