@@ -3,7 +3,7 @@ Introduction
 
 Welcome to the **Wearable Technology Laboratory**!
 
-.. figure:: ./chapters/images/logo_2025A.png
+.. image:: ./chapters/images/logo_2025A.png
    :width: 400
    :align: center
    :alt: The Wearable Technology Laboratory logo

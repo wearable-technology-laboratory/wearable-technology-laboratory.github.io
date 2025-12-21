@@ -1,5 +1,11 @@
 Research
 ========
+
+.. figure:: ./images/wearables_overview.png
+   :width: 800
+   :align: center
+   :alt: Diagram showing a cross section of a wearable device with various components labelled
+
 The lab has experience in essentially every aspect of wearable device development and deployment, from low technology readiness research to high technology readiness use of devices. This work has developed over nearly 20 years, giving us a lot of breath. We have example work in all of:
 
 - Sensing:
