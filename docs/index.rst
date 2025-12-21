@@ -8,6 +8,7 @@ Welcome to the **Wearable Technology Laboratory**!
    :align: center
    :alt: The Wearable Technology Laboratory logo
 
+
 An overview of our work:
 
 .. figure:: ./chapters/images/wearables_overview.png
@@ -17,7 +18,7 @@ An overview of our work:
 
 
 .. toctree::
-   :maxdepth: 2
+   :maxdepth: 1
    :includehidden:
 
    Home <self>

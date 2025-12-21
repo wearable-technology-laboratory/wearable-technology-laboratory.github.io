@@ -39,7 +39,7 @@ html_theme_options = dict(
             "Alex Casson|https://research.manchester.ac.uk/en/persons/alex.casson",
         ]
     ),
-    github_url="https://github.com/UOM-EEE-EEEN11202/wearable-technology-laboratory.github.io/tree/main/docs/",
+    github_url="https://github.com/wearable-technology-laboratory/wearable-technology-laboratory.github.io/tree/main/docs/",
 )
 html_show_copyright = True
 html_show_sphinx = False
