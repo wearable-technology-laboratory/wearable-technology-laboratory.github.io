@@ -2,7 +2,7 @@
 project = "Wearable Technology Laboratory"
 copyright = 'Alex Casson. <a class="nav-link text-light" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">Released under CC-BY-NC-SA 4.0 license.</a>'
 author = "Alex Casson"
-release = "0.1"
+release = "1"
 templates_path = ["_templates"]
 exclude_patterns = []
 language = "en_GB"
